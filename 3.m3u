@@ -1,4 +1,162 @@
 #EXTM3U url-tvg="http://gloriouss.live/xmltv.php?username=toni693417125&password=7a1dd48d1e"
+#EXTINF:-1 tvg-chno="1" tvg-id="RTSH1.al" tvg-name="AL: RTSH 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3158.png?98260" group-title="FAMILJARE",AL: RTSH 1
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294507.ts
+#EXTINF:-1 tvg-chno="2" tvg-id="TopChannel.al" tvg-name="AL: TOP CHANNEL 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3073.png?49435" group-title="FAMILJARE",AL: TOP CHANNEL 4K
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294490.ts
+#EXTINF:-1 tvg-chno="3" tvg-name="AL: VIZION PLUS 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8530.png?80477" group-title="FAMILJARE",AL: VIZION PLUS 4K
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/613014.ts
+#EXTINF:-1 tvg-chno="4" tvg-name="AL: RTSH 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3151.png?34544" group-title="FAMILJARE",AL: RTSH 2
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294508.ts
+#EXTINF:-1 tvg-chno="5" tvg-name="AL: KLAN 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3231.png?35840" group-title="FAMILJARE",AL: KLAN 4K
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/553762.ts
+#EXTINF:-1 tvg-chno="6" tvg-name="AL: NEWS 24 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3179.png?66907" group-title="FAMILJARE",AL: NEWS 24 4K
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/616166.ts
+#EXTINF:-1 tvg-chno="7" tvg-id="ABCNews.al" tvg-name="AL: ABC NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11007.png?19903" group-title="FAMILJARE",AL: ABC NEWS
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294518.ts
+#EXTINF:-1 tvg-chno="8" tvg-name="GOLD: MELODY TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/446.jpg?33580" group-title="FAMILJARE",GOLD: MELODY TV
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816395.ts
+#EXTINF:-1 tvg-chno="9" tvg-id="TringTring.al" tvg-name="GOLD: TRING TRING" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14167.png?65011" group-title="FAMILJARE",GOLD: TRING TRING
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816602.ts
+#EXTINF:-1 tvg-chno="10" tvg-id="TringKids.al" tvg-name="GOLD: TRING KIDS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14178.png?89298" group-title="FAMILJARE",GOLD: TRING KIDS
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816603.ts
+#EXTINF:-1 tvg-chno="11" tvg-id="TipTv.al" tvg-name="GOLD: TIP TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3075.png?90577" group-title="FAMILJARE",GOLD: TIP TV
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816599.ts
+#EXTINF:-1 tvg-chno="12" tvg-name="AL: T HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11131.jpg?45301" group-title="FAMILJARE",AL: T HD
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294540.ts
+#EXTINF:-1 tvg-chno="13" tvg-id="euronews.al" tvg-name="SAT: EURONEWS ALBANIA ᴿᴬᵂ" tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/12044.jpg?43507" group-title="FAMILJARE",SAT: EURONEWS ALBANIA ᴿᴬᵂ
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/2217937.ts
+#EXTINF:-1 tvg-chno="14" tvg-name="AL: SCAN TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3310.jpg?12916" group-title="FAMILJARE",AL: SCAN TV
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294607.ts
+#EXTINF:-1 tvg-chno="15" tvg-id="01TV.fr" tvg-name="AL: TOP NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11014.png?27116" group-title="FAMILJARE",AL: TOP NEWS
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294502.ts
+#EXTINF:-1 tvg-chno="16" tvg-name="AL: FAX NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7726.png?52742" group-title="FAMILJARE",AL: FAX NEWS
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294526.ts
+#EXTINF:-1 tvg-chno="17" tvg-name="AL: MY MUSIC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8503.png?9487" group-title="FAMILJARE",AL: MY MUSIC
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294605.ts
+#EXTINF:-1 tvg-chno="18" tvg-name="AL: RTSH PLUS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3149.png?14407" group-title="FAMILJARE",AL: RTSH PLUS
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294513.ts
+#EXTINF:-1 tvg-chno="20" tvg-name="AL: REPORT TV HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10999.png?6717" group-title="FAMILJARE",AL: REPORT TV HD
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/578152.ts
+#EXTINF:-1 tvg-chno="21" tvg-name="GOLD: ELRODI" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14225.png?82744" group-title="FAMILJARE",GOLD: ELRODI
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816415.ts
+#EXTINF:-1 tvg-chno="22" tvg-name="AL: FOLK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3274.jpg?24274" group-title="FAMILJARE",AL: FOLK
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294614.ts
+#EXTINF:-1 tvg-chno="24" tvg-name="AL: KANAL D DRAMA 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2291.jpg?21106" group-title="FAMILJARE",AL: KANAL D DRAMA 4K
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/578144.ts
+#EXTINF:-1 tvg-chno="25" tvg-name="AL: TRING HISTORI" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10672.png?68252" group-title="FAMILJARE",AL: TRING HISTORI
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294564.ts
+#EXTINF:-1 tvg-chno="26" tvg-name="AL: TRING SPORT NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11052.jpg?27754" group-title="FAMILJARE",AL: TRING SPORT NEWS
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294783.ts
+#EXTINF:-1 tvg-chno="27" tvg-id="OraNews.al" tvg-name="AL: ORA NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11009.png?59300" group-title="FAMILJARE",AL: ORA NEWS
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294504.ts
+#EXTINF:-1 tvg-chno="29" tvg-name="AL: TRING AKSION" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3044.jpg?68922" group-title="FAMILJARE",AL: TRING AKSION
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294663.ts
+#EXTINF:-1 tvg-chno="30" tvg-name="AL: TRING SHQIP" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3044.jpg?68922" group-title="FAMILJARE",AL: TRING SHQIP
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294669.ts
+#EXTINF:-1 tvg-chno="32" tvg-id="RTSHShqip.al" tvg-name="AL: RTSH SHQIP" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3148.png?61096" group-title="FAMILJARE",AL: RTSH SHQIP
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294514.ts
+#EXTINF:-1 tvg-chno="40" tvg-name="###### SPORT ######" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1b/Animated-Flag-Albania.gif" group-title="SPORTET SHQIPTARE",###### SPORT ######
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294782.ts
+#EXTINF:-1 tvg-chno="41" tvg-name="AL: ART SPORT 1 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3353.png?ver=53648" group-title="SPORTET SHQIPTARE",AL: ART SPORT 1 4K
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/1171626.ts
+#EXTINF:-1 tvg-chno="42" tvg-name="AL: ART SPORT 2 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3346.png?6349" group-title="SPORTET SHQIPTARE",AL: ART SPORT 2 4K
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294801.ts
+#EXTINF:-1 tvg-chno="43" tvg-name="AL: ART SPORT 2 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3346.png?99160" group-title="SPORTET SHQIPTARE",AL: ART SPORT 2 HD
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/588235.ts
+#EXTINF:-1 tvg-chno="44" tvg-name="AL: ART SPORT 3 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10098.png?42693" group-title="SPORTET SHQIPTARE",AL: ART SPORT 3 4K
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294802.ts
+#EXTINF:-1 tvg-chno="45" tvg-name="AL: ART SPORT 3 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11073.png?75356" group-title="SPORTET SHQIPTARE",AL: ART SPORT 3 HD
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/588236.ts
+#EXTINF:-1 tvg-chno="46" tvg-name="AL: ART SPORT 4 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8588.png?34564" group-title="SPORTET SHQIPTARE",AL: ART SPORT 4 4K
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/609989.ts
+#EXTINF:-1 tvg-chno="47" tvg-name="AL: ART SPORT 5 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6134.png?83676" group-title="SPORTET SHQIPTARE",AL: ART SPORT 5 4K
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/410170.ts
+#EXTINF:-1 tvg-chno="48" tvg-name="AL: ART SPORT 5 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6134.png?37101" group-title="SPORTET SHQIPTARE",AL: ART SPORT 5 HD
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/588260.ts
+#EXTINF:-1 tvg-chno="49" tvg-name="AL: ART SPORT 6 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10099.png?16531" group-title="SPORTET SHQIPTARE",AL: ART SPORT 6 4K
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/410171.ts
+#EXTINF:-1 tvg-chno="50" tvg-name="AL: SUPER SPORT 1 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3107.png?26807" group-title="SPORTET SHQIPTARE",AL: SUPER SPORT 1 4K
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/588269.ts
+#EXTINF:-1 tvg-chno="51" tvg-name="AL: SUPER SPORT 1 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3107.png?72368" group-title="SPORTET SHQIPTARE",AL: SUPER SPORT 1 HD
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294788.ts
+#EXTINF:-1 tvg-chno="52" tvg-name="AL: SUPER SPORT 2 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3122.png?19785" group-title="SPORTET SHQIPTARE",AL: SUPER SPORT 2 4K
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/588270.ts
+#EXTINF:-1 tvg-chno="53" tvg-name="AL: SUPER SPORT 2 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3122.png?1452" group-title="SPORTET SHQIPTARE",AL: SUPER SPORT 2 HD
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294789.ts
+#EXTINF:-1 tvg-chno="54" tvg-name="AL: SUPER SPORT 3 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3109.png?90946" group-title="SPORTET SHQIPTARE",AL: SUPER SPORT 3 4K
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/588271.ts
+#EXTINF:-1 tvg-chno="55" tvg-name="AL: SUPER SPORT 3 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3109.png?39717" group-title="SPORTET SHQIPTARE",AL: SUPER SPORT 3 HD
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294790.ts
+#EXTINF:-1 tvg-chno="56" tvg-name="AL: SUPER SPORT 4 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3105.png?62651" group-title="SPORTET SHQIPTARE",AL: SUPER SPORT 4 4K
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/588272.ts
+#EXTINF:-1 tvg-chno="57" tvg-name="AL: SUPER SPORT 4 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3105.png?71932" group-title="SPORTET SHQIPTARE",AL: SUPER SPORT 4 HD
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294791.ts
+#EXTINF:-1 tvg-chno="58" tvg-name="AL: SUPER SPORT 5 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3103.png?1223" group-title="SPORTET SHQIPTARE",AL: SUPER SPORT 5 4K
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/588273.ts
+#EXTINF:-1 tvg-chno="59" tvg-name="AL: SUPER SPORT 5 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3103.png?72411" group-title="SPORTET SHQIPTARE",AL: SUPER SPORT 5 HD
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294792.ts
+#EXTINF:-1 tvg-chno="60" tvg-name="AL: SUPER SPORT 6 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3099.png?30295" group-title="SPORTET SHQIPTARE",AL: SUPER SPORT 6 4K
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/588275.ts
+#EXTINF:-1 tvg-chno="61" tvg-name="AL: SUPER SPORT 6 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3099.png?10538" group-title="SPORTET SHQIPTARE",AL: SUPER SPORT 6 HD
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294793.ts
+#EXTINF:-1 tvg-chno="62" tvg-name="AL: SUPER SPORT 7 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3097.png?47238" group-title="SPORTET SHQIPTARE",AL: SUPER SPORT 7 HD
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294794.ts
+#EXTINF:-1 tvg-chno="63" tvg-name="AL: TRING SPORT 1 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3054.png?ver=38866" group-title="SPORTET SHQIPTARE",AL: TRING SPORT 1 4K
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/587377.ts
+#EXTINF:-1 tvg-chno="64" tvg-name="AL: TRING SPORT 1 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3054.png?15228" group-title="SPORTET SHQIPTARE",AL: TRING SPORT 1 HD
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294784.ts
+#EXTINF:-1 tvg-chno="65" tvg-name="AL: TRING SPORT 2 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3048.png?ver=37966" group-title="SPORTET SHQIPTARE",AL: TRING SPORT 2 4K
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/587376.ts
+#EXTINF:-1 tvg-chno="66" tvg-name="AL: TRING SPORT 2 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3048.png?23985" group-title="SPORTET SHQIPTARE",AL: TRING SPORT 2 HD
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294785.ts
+#EXTINF:-1 tvg-chno="67" tvg-name="AL: TRING SPORT 3 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3053.png?71213" group-title="SPORTET SHQIPTARE",AL: TRING SPORT 3 4K
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/587372.ts
+#EXTINF:-1 tvg-chno="68" tvg-name="AL: TRING SPORT 3 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3053.png?40444" group-title="SPORTET SHQIPTARE",AL: TRING SPORT 3 HD
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294786.ts
+#EXTINF:-1 tvg-chno="69" tvg-name="AL: TRING SPORT 4 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3046.jpg?32847" group-title="SPORTET SHQIPTARE",AL: TRING SPORT 4 HD
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294787.ts
+#EXTINF:-1 tvg-chno="70" tvg-name="AL: KUJTESA SPORT 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3200.png?25660" group-title="SPORTET SHQIPTARE",AL: KUJTESA SPORT 1
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294795.ts
+#EXTINF:-1 tvg-chno="71" tvg-name="AL: KUJTESA SPORT 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3198.png?6873" group-title="SPORTET SHQIPTARE",AL: KUJTESA SPORT 2
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294796.ts
+#EXTINF:-1 tvg-chno="72" tvg-name="AL: KUJTESA SPORT 3" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8570.png?32066" group-title="SPORTET SHQIPTARE",AL: KUJTESA SPORT 3
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294797.ts
+#EXTINF:-1 tvg-chno="73" tvg-name="AL: KUJTESA SPORT 4" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11064.png?55652" group-title="SPORTET SHQIPTARE",AL: KUJTESA SPORT 4
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294798.ts
+#EXTINF:-1 tvg-chno="74" tvg-id="RTSHSport.al" tvg-name="AL: RTSH SPORT HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3147.jpeg?ver=40716" group-title="SPORTET SHQIPTARE",AL: RTSH SPORT HD
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/294515.ts
+#EXTINF:-1 tvg-chno="75" tvg-name="### ALBANIA SPORT ᴳᴼᴸᴰ ᴿᴬᵂ ###" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1b/Animated-Flag-Albania.gif" group-title="SPORTET SHQIPTARE",### ALBANIA SPORT ᴳᴼᴸᴰ ᴿᴬᵂ ###
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816367.ts
+#EXTINF:-1 tvg-chno="76" tvg-name="GOLD: SUPER SPORT 1 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3107.png?85081" group-title="SPORTET SHQIPTARE",GOLD: SUPER SPORT 1 ᴴᴰ
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816366.ts
+#EXTINF:-1 tvg-chno="77" tvg-name="GOLD: SUPER SPORT 2 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3122.png?88504" group-title="SPORTET SHQIPTARE",GOLD: SUPER SPORT 2 ᴴᴰ
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816365.ts
+#EXTINF:-1 tvg-chno="78" tvg-name="GOLD: SUPER SPORT 3 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3109.png?26086" group-title="SPORTET SHQIPTARE",GOLD: SUPER SPORT 3 ᴴᴰ
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816364.ts
+#EXTINF:-1 tvg-chno="79" tvg-name="GOLD: SUPER SPORT 4 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3105.png?73006" group-title="SPORTET SHQIPTARE",GOLD: SUPER SPORT 4 ᴴᴰ
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816363.ts
+#EXTINF:-1 tvg-chno="80" tvg-name="GOLD: SUPER SPORT 5 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3103.png?55694" group-title="SPORTET SHQIPTARE",GOLD: SUPER SPORT 5 ᴴᴰ
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816362.ts
+#EXTINF:-1 tvg-chno="81" tvg-name="GOLD: SUPER SPORT 6 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3099.png?38821" group-title="SPORTET SHQIPTARE",GOLD: SUPER SPORT 6 ᴴᴰ
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816361.ts
+#EXTINF:-1 tvg-chno="82" tvg-name="GOLD: SUPER SPORT 7 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3097.png?82278" group-title="SPORTET SHQIPTARE",GOLD: SUPER SPORT 7 ᴴᴰ
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816360.ts
+#EXTINF:-1 tvg-chno="83" tvg-name="GOLD: EXTREM LIVE EVENT" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14843.png?61872" group-title="SPORTET SHQIPTARE",GOLD: EXTREM LIVE EVENT
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816359.ts
+#EXTINF:-1 tvg-chno="84" tvg-name="GOLD: EURO SPORT 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/906.jpg?76768" group-title="SPORTET SHQIPTARE",GOLD: EURO SPORT 1
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816358.ts
+#EXTINF:-1 tvg-chno="85" tvg-name="GOLD: EURO SPORT 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14071.png?28740" group-title="SPORTET SHQIPTARE",GOLD: EURO SPORT 2
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816357.ts
+#EXTINF:-1 tvg-chno="86" tvg-name="GOLD: EURO SPORT 1 ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/906.jpg?76768" group-title="SPORTET SHQIPTARE",GOLD: EURO SPORT 1 ᴿᴬᵂ
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816356.ts
+#EXTINF:-1 tvg-chno="87" tvg-name="GOLD: EURO SPORT 2 ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14071.png?28740" group-title="SPORTET SHQIPTARE",GOLD: EURO SPORT 2 ᴿᴬᵂ
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816355.ts
+#EXTINF:-1 tvg-chno="88" tvg-name="GOLD: SUPER SPORT 1 ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3107.png?34778" group-title="SPORTET SHQIPTARE",GOLD: SUPER SPORT 1 ᴿᴬᵂ
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816354.ts
+#EXTINF:-1 tvg-chno="89" tvg-name="GOLD: SUPER SPORT 2 ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3122.png?56443" group-title="SPORTET SHQIPTARE",GOLD: SUPER SPORT 2 ᴿᴬᵂ
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816353.ts
+#EXTINF:-1 tvg-chno="90" tvg-name="GOLD: SUPER SPORT 3 ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3109.png?42776" group-title="SPORTET SHQIPTARE",GOLD: SUPER SPORT 3 ᴿᴬᵂ
+http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816352.ts
 #EXTINF:-1 tvg-name="##### UNITED KINGDOM ᴿᴬᵂ #####" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2d/Animated-Flag-United-Kingdom.gif" group-title="8K| SPORT ON AIR ⁸ᴷ",##### UNITED KINGDOM ᴿᴬᵂ #####
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/1562538.ts
 #EXTINF:-1 tvg-id="skysportsnews.uk" tvg-name="UK: SKY SPORT NEWS ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12268.jpg?61361" group-title="8K| SPORT ON AIR ⁸ᴷ",UK: SKY SPORT NEWS ᴿᴬᵂ
@@ -1469,16 +1627,10 @@ http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816606.ts
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816605.ts
 #EXTINF:-1 tvg-name="GOLD: CUFO" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14187.png?40675" group-title="AL| ALBANIA ᴳᴼᴸᴰ ᴿᴬᵂ",GOLD: CUFO
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816604.ts
-#EXTINF:-1 tvg-id="TringKids.al" tvg-name="GOLD: TRING KIDS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14178.png?89298" group-title="FAMILJARE",GOLD: TRING KIDS
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816603.ts
-#EXTINF:-1 tvg-id="TringTring.al" tvg-name="GOLD: TRING TRING" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14167.png?65011" group-title="FAMILJARE",GOLD: TRING TRING
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816602.ts
 #EXTINF:-1 tvg-name="GOLD: E KIDS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14182.png?3070" group-title="FAMILJARE",GOLD: E KIDS
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816601.ts
 #EXTINF:-1 tvg-name="GOLD: E TOM & JERRY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13079.jpg?88625" group-title="AL| ALBANIA ᴳᴼᴸᴰ ᴿᴬᵂ",GOLD: E TOM & JERRY
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816600.ts
-#EXTINF:-1 tvg-id="TipTv.al" tvg-name="GOLD: TIP TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3075.png?90577" group-title="FAMILJARE",GOLD: TIP TV
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816599.ts
 #EXTINF:-1 tvg-name="GOLD: DUCK TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1943.jpg?20281" group-title="AL| ALBANIA ᴳᴼᴸᴰ ᴿᴬᵂ",GOLD: DUCK TV
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816598.ts
 #EXTINF:-1 tvg-name="GOLD: TAO TAO ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14183.png?23674" group-title="AL| ALBANIA ᴳᴼᴸᴰ ᴿᴬᵂ",GOLD: TAO TAO ᴴᴰ
@@ -1845,8 +1997,6 @@ http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816418.ts
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816417.ts
 #EXTINF:-1 tvg-name="GOLD: MTV 80S" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10746.jpg?3901" group-title="AL| ALBANIA ᴳᴼᴸᴰ ᴿᴬᵂ",GOLD: MTV 80S
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816416.ts
-#EXTINF:-1 tvg-name="GOLD: ELRODI" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14225.png?82744" group-title="FAMILJARE",GOLD: ELRODI
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816415.ts
 #EXTINF:-1 tvg-name="GOLD: IN TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/963.jpg?40702" group-title="AL| ALBANIA ᴳᴼᴸᴰ ᴿᴬᵂ",GOLD: IN TV
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816414.ts
 #EXTINF:-1 tvg-name="GOLD: MTV KOSOVA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12215.jpg?59646" group-title="AL| ALBANIA ᴳᴼᴸᴰ ᴿᴬᵂ",GOLD: MTV KOSOVA
@@ -1885,8 +2035,6 @@ http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816398.ts
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816397.ts
 #EXTINF:-1 tvg-name="GOLD: TURBO CHANNEL" group-title="AL| ALBANIA ᴳᴼᴸᴰ ᴿᴬᵂ",GOLD: TURBO CHANNEL
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816396.ts
-#EXTINF:-1 tvg-name="GOLD: MELODY TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/446.jpg?33580" group-title="FAMILJARE",GOLD: MELODY TV
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816395.ts
 #EXTINF:-1 tvg-name="GOLD: SUPER SONIC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3041.jpg?72123" group-title="AL| ALBANIA ᴳᴼᴸᴰ ᴿᴬᵂ",GOLD: SUPER SONIC
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816394.ts
 #EXTINF:-1 tvg-name="GOLD: BALKANIKA MUSIC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3338.jpg?2455" group-title="AL| ALBANIA ᴳᴼᴸᴰ ᴿᴬᵂ",GOLD: BALKANIKA MUSIC
@@ -1941,38 +2089,6 @@ http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816370.ts
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816369.ts
 #EXTINF:-1 tvg-name="GOLD: ENGLISH CLUB" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6338.jpg?61244" group-title="AL| ALBANIA ᴳᴼᴸᴰ ᴿᴬᵂ",GOLD: ENGLISH CLUB
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816368.ts
-#EXTINF:-1 tvg-name="### ALBANIA SPORT ᴳᴼᴸᴰ ᴿᴬᵂ ###" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1b/Animated-Flag-Albania.gif" group-title="AL| ALBANIA SPORT ᴳᴼᴸᴰ ᴿᴬᵂ",### ALBANIA SPORT ᴳᴼᴸᴰ ᴿᴬᵂ ###
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816367.ts
-#EXTINF:-1 tvg-name="GOLD: SUPER SPORT 1 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3107.png?85081" group-title="AL| ALBANIA SPORT ᴳᴼᴸᴰ ᴿᴬᵂ",GOLD: SUPER SPORT 1 ᴴᴰ
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816366.ts
-#EXTINF:-1 tvg-name="GOLD: SUPER SPORT 2 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3122.png?88504" group-title="AL| ALBANIA SPORT ᴳᴼᴸᴰ ᴿᴬᵂ",GOLD: SUPER SPORT 2 ᴴᴰ
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816365.ts
-#EXTINF:-1 tvg-name="GOLD: SUPER SPORT 3 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3109.png?26086" group-title="AL| ALBANIA SPORT ᴳᴼᴸᴰ ᴿᴬᵂ",GOLD: SUPER SPORT 3 ᴴᴰ
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816364.ts
-#EXTINF:-1 tvg-name="GOLD: SUPER SPORT 4 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3105.png?73006" group-title="AL| ALBANIA SPORT ᴳᴼᴸᴰ ᴿᴬᵂ",GOLD: SUPER SPORT 4 ᴴᴰ
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816363.ts
-#EXTINF:-1 tvg-name="GOLD: SUPER SPORT 5 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3103.png?55694" group-title="AL| ALBANIA SPORT ᴳᴼᴸᴰ ᴿᴬᵂ",GOLD: SUPER SPORT 5 ᴴᴰ
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816362.ts
-#EXTINF:-1 tvg-name="GOLD: SUPER SPORT 6 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3099.png?38821" group-title="AL| ALBANIA SPORT ᴳᴼᴸᴰ ᴿᴬᵂ",GOLD: SUPER SPORT 6 ᴴᴰ
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816361.ts
-#EXTINF:-1 tvg-name="GOLD: SUPER SPORT 7 ᴴᴰ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3097.png?82278" group-title="AL| ALBANIA SPORT ᴳᴼᴸᴰ ᴿᴬᵂ",GOLD: SUPER SPORT 7 ᴴᴰ
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816360.ts
-#EXTINF:-1 tvg-name="GOLD: EXTREM LIVE EVENT" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14843.png?61872" group-title="AL| ALBANIA SPORT ᴳᴼᴸᴰ ᴿᴬᵂ",GOLD: EXTREM LIVE EVENT
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816359.ts
-#EXTINF:-1 tvg-name="GOLD: EURO SPORT 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/906.jpg?76768" group-title="AL| ALBANIA SPORT ᴳᴼᴸᴰ ᴿᴬᵂ",GOLD: EURO SPORT 1
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816358.ts
-#EXTINF:-1 tvg-name="GOLD: EURO SPORT 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14071.png?28740" group-title="AL| ALBANIA SPORT ᴳᴼᴸᴰ ᴿᴬᵂ",GOLD: EURO SPORT 2
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816357.ts
-#EXTINF:-1 tvg-name="GOLD: EURO SPORT 1 ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/906.jpg?76768" group-title="AL| ALBANIA SPORT ᴳᴼᴸᴰ ᴿᴬᵂ",GOLD: EURO SPORT 1 ᴿᴬᵂ
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816356.ts
-#EXTINF:-1 tvg-name="GOLD: EURO SPORT 2 ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14071.png?28740" group-title="AL| ALBANIA SPORT ᴳᴼᴸᴰ ᴿᴬᵂ",GOLD: EURO SPORT 2 ᴿᴬᵂ
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816355.ts
-#EXTINF:-1 tvg-name="GOLD: SUPER SPORT 1 ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3107.png?34778" group-title="AL| ALBANIA SPORT ᴳᴼᴸᴰ ᴿᴬᵂ",GOLD: SUPER SPORT 1 ᴿᴬᵂ
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816354.ts
-#EXTINF:-1 tvg-name="GOLD: SUPER SPORT 2 ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3122.png?56443" group-title="AL| ALBANIA SPORT ᴳᴼᴸᴰ ᴿᴬᵂ",GOLD: SUPER SPORT 2 ᴿᴬᵂ
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816353.ts
-#EXTINF:-1 tvg-name="GOLD: SUPER SPORT 3 ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3109.png?42776" group-title="AL| ALBANIA SPORT ᴳᴼᴸᴰ ᴿᴬᵂ",GOLD: SUPER SPORT 3 ᴿᴬᵂ
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816352.ts
 #EXTINF:-1 tvg-name="GOLD: SUPER SPORT 4 ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3105.png?36997" group-title="AL| ALBANIA SPORT ᴳᴼᴸᴰ ᴿᴬᵂ",GOLD: SUPER SPORT 4 ᴿᴬᵂ
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/1816351.ts
 #EXTINF:-1 tvg-name="GOLD: SUPER SPORT 5 ᴿᴬᵂ" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3103.png?70997" group-title="AL| ALBANIA SPORT ᴳᴼᴸᴰ ᴿᴬᵂ",GOLD: SUPER SPORT 5 ᴿᴬᵂ
@@ -2081,8 +2197,6 @@ http://gloriouss.live/live/toni693417125/7a1dd48d1e/2217940.ts
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/2217939.ts
 #EXTINF:-1 tvg-id="topnews.al" tvg-name="SAT: TOP NEWS ᴿᴬᵂ" tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/11014.png?27303" group-title="FAMILJARE",SAT: TOP NEWS ᴿᴬᵂ
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/2217938.ts
-#EXTINF:-1 tvg-id="euronews.al" tvg-name="SAT: EURONEWS ALBANIA ᴿᴬᵂ" tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/12044.jpg?43507" group-title="FAMILJARE",SAT: EURONEWS ALBANIA ᴿᴬᵂ
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/2217937.ts
 #EXTINF:-1 tvg-id="klannews.al" tvg-name="SAT: KLAN NEWS ᴿᴬᵂ" tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/14135.png?10676" group-title="AL| ALBANIA ᴾᴿᴱᴹᴵᵁᴹ ᴿᴬᵂ",SAT: KLAN NEWS ᴿᴬᵂ
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/2217936.ts
 #EXTINF:-1 tvg-name="SAT: A2 CNN ᴿᴬᵂ" tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/14246.png?93320" group-title="AL| ALBANIA ᴾᴿᴱᴹᴵᵁᴹ ᴿᴬᵂ",SAT: A2 CNN ᴿᴬᵂ
@@ -2669,24 +2783,14 @@ http://gloriouss.live/live/toni693417125/7a1dd48d1e/2209774.ts
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/2209773.ts
 #EXTINF:-1 tvg-name="AL: BIG BROTHER VIP KOSOVA 2 ⁽ᴮᴷ⁾" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14736.png?80060" group-title="AL| GJENERALE",AL: BIG BROTHER VIP KOSOVA 2 ⁽ᴮᴷ⁾
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/2209772.ts
-#EXTINF:-1 tvg-id="TopChannel.al" tvg-name="AL: TOP CHANNEL 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3073.png?49435" group-title="FAMILJARE",AL: TOP CHANNEL 4K
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294490.ts
 #EXTINF:-1 tvg-name="AL: TOP CHANNEL HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3073.png?48220" group-title="FAMILJARE",AL: TOP CHANNEL HD
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/692754.ts
-#EXTINF:-1 tvg-name="AL: KLAN 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3231.png?35840" group-title="FAMILJARE",AL: KLAN 4K
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/553762.ts
 #EXTINF:-1 tvg-name="AL: KLAN HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3231.png?57331" group-title="FAMILJARE",AL: KLAN HD
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294492.ts
 #EXTINF:-1 tvg-name="AL: KLAN PLUS 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3229.png?34640" group-title="AL| GJENERALE",AL: KLAN PLUS 4K
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294495.ts
-#EXTINF:-1 tvg-name="AL: VIZION PLUS 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8530.png?80477" group-title="FAMILJARE",AL: VIZION PLUS 4K
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/613014.ts
 #EXTINF:-1 tvg-name="AL: VIZION PLUS HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8530.png?45293" group-title="FAMILJARE",AL: VIZION PLUS HD
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294505.ts
-#EXTINF:-1 tvg-id="RTSH1.al" tvg-name="AL: RTSH 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3158.png?98260" group-title="FAMILJARE",AL: RTSH 1
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294507.ts
-#EXTINF:-1 tvg-name="AL: RTSH 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3151.png?34544" group-title="FAMILJARE",AL: RTSH 2
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294508.ts
 #EXTINF:-1 tvg-id="RTSH3.al" tvg-name="AL: RTSH 3" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3154.png?18214" group-title="AL| GJENERALE",AL: RTSH 3
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294509.ts
 #EXTINF:-1 tvg-name="AL: RTSH GJIROKASTRA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3880.png?19463" group-title="AL| GJENERALE",AL: RTSH GJIROKASTRA
@@ -2755,20 +2859,12 @@ http://gloriouss.live/live/toni693417125/7a1dd48d1e/294588.ts
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294476.ts
 #EXTINF:-1 tvg-name="AL: A2 CNN" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11008.png?93697" group-title="AL| LAJME",AL: A2 CNN
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294517.ts
-#EXTINF:-1 tvg-id="ABCNews.al" tvg-name="AL: ABC NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11007.png?19903" group-title="FAMILJARE",AL: ABC NEWS
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294518.ts
 #EXTINF:-1 tvg-name="AL: ARTA NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11006.png?76601" group-title="AL| LAJME",AL: ARTA NEWS
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294521.ts
 #EXTINF:-1 tvg-name="AL: ALB UK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11072.jpg?64990" group-title="AL| LAJME",AL: ALB UK
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294624.ts
-#EXTINF:-1 tvg-name="AL: FAX NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7726.png?52742" group-title="FAMILJARE",AL: FAX NEWS
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294526.ts
-#EXTINF:-1 tvg-id="OraNews.al" tvg-name="AL: ORA NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11009.png?59300" group-title="FAMILJARE",AL: ORA NEWS
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294504.ts
 #EXTINF:-1 tvg-name="AL: CNA TV 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3072.jpg?28204" group-title="AL| LAJME",AL: CNA TV 4K
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/578176.ts
-#EXTINF:-1 tvg-name="AL: NEWS 24 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3179.png?66907" group-title="FAMILJARE",AL: NEWS 24 4K
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/616166.ts
 #EXTINF:-1 tvg-id="News24.al" tvg-name="AL: NEWS 24" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11012.png?72913" group-title="FAMILJARE",AL: NEWS 24
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294503.ts
 #EXTINF:-1 tvg-name="AL: KLAN NEWS 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14135.png?95700" group-title="AL| LAJME",AL: KLAN NEWS 4K
@@ -2785,8 +2881,6 @@ http://gloriouss.live/live/toni693417125/7a1dd48d1e/1167280.ts
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294516.ts
 #EXTINF:-1 tvg-name="AL: DRITA TV 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9385.png?27666" group-title="AL| LAJME",AL: DRITA TV 4K
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/578140.ts
-#EXTINF:-1 tvg-id="01TV.fr" tvg-name="AL: TOP NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11014.png?27116" group-title="FAMILJARE",AL: TOP NEWS
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294502.ts
 #EXTINF:-1 tvg-name="AL: RTSH KORCA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3164.png?53049" group-title="AL| LAJME",AL: RTSH KORCA
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294512.ts
 #EXTINF:-1 tvg-name="AL: TV BESA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6114.png?89311" group-title="AL| LAJME",AL: TV BESA
@@ -2809,8 +2903,6 @@ http://gloriouss.live/live/toni693417125/7a1dd48d1e/294557.ts
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294555.ts
 #EXTINF:-1 tvg-name="AL: TV LIRIA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3172.png?97431" group-title="AL| LAJME",AL: TV LIRIA
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294548.ts
-#EXTINF:-1 tvg-name="AL: RTSH PLUS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3149.png?14407" group-title="FAMILJARE",AL: RTSH PLUS
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294513.ts
 #EXTINF:-1 tvg-name="AL: TV DIELLI" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10870.png?44799" group-title="AL| LAJME",AL: TV DIELLI
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294545.ts
 #EXTINF:-1 tvg-name="AL: TDC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3082.png?66934" group-title="AL| LAJME",AL: TDC
@@ -2839,8 +2931,6 @@ http://gloriouss.live/live/toni693417125/7a1dd48d1e/294533.ts
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294530.ts
 #EXTINF:-1 tvg-name="AL: TV2 GOSTIVAR" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2981.png?34635" group-title="AL| LAJME",AL: TV2 GOSTIVAR
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294627.ts
-#EXTINF:-1 tvg-name="AL: REPORT TV HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10999.png?6717" group-title="FAMILJARE",AL: REPORT TV HD
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/578152.ts
 #EXTINF:-1 tvg-name="###### MUZIKË ######" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1b/Animated-Flag-Albania.gif" group-title="AL| MUZIKË",###### MUZIKË ######
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294586.ts
 #EXTINF:-1 tvg-name="AL: CIFTELI HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2998.jpg?41492" group-title="AL| MUZIKË",AL: CIFTELI HD
@@ -2865,8 +2955,6 @@ http://gloriouss.live/live/toni693417125/7a1dd48d1e/294592.ts
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294633.ts
 #EXTINF:-1 tvg-name="AL: RTV 21 PLUS 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3152.jpg?56941" group-title="AL| MUZIKË",AL: RTV 21 PLUS 4K
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294632.ts
-#EXTINF:-1 tvg-name="AL: MY MUSIC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8503.png?9487" group-title="FAMILJARE",AL: MY MUSIC
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294605.ts
 #EXTINF:-1 tvg-name="AL: MTV KOSOVA" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12215.jpg?39173" group-title="AL| MUZIKË",AL: MTV KOSOVA
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294595.ts
 #EXTINF:-1 tvg-name="AL: TURBO CHANNEL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3038.jpg?81292" group-title="AL| MUZIKË",AL: TURBO CHANNEL
@@ -2875,8 +2963,6 @@ http://gloriouss.live/live/toni693417125/7a1dd48d1e/294625.ts
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294603.ts
 #EXTINF:-1 tvg-name="AL: CLUB TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3322.jpg?82533" group-title="AL| MUZIKË",AL: CLUB TV
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294621.ts
-#EXTINF:-1 tvg-name="AL: FOLK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3274.jpg?24274" group-title="AL| MUZIKË",AL: FOLK
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294614.ts
 #EXTINF:-1 tvg-name="AL: RTSH MUSIC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3150.png?86111" group-title="AL| MUZIKË",AL: RTSH MUSIC
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294609.ts
 #EXTINF:-1 tvg-name="AL: SHARRI MUZIK" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11325.jpg?72013" group-title="AL| MUZIKË",AL: SHARRI MUZIK
@@ -3063,20 +3149,14 @@ http://gloriouss.live/live/toni693417125/7a1dd48d1e/294501.ts
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/518399.ts
 #EXTINF:-1 tvg-name="AL: LIFE HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12396.png?87378" group-title="AL| FILMA HD/SERIALE",AL: LIFE HD
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294730.ts
-#EXTINF:-1 tvg-name="AL: KANAL D DRAMA 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2291.jpg?21106" group-title="FAMILJARE",AL: KANAL D DRAMA 4K
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/578144.ts
 #EXTINF:-1 tvg-name="AL: RTSH FILM" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3153.png?36276" group-title="AL| FILMA HD/SERIALE",AL: RTSH FILM
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294511.ts
-#EXTINF:-1 tvg-id="RTSHShqip.al" tvg-name="AL: RTSH SHQIP" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3148.png?61096" group-title="FAMILJARE",AL: RTSH SHQIP
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294514.ts
 #EXTINF:-1 tvg-name="AL: RTV ILIRIDA FILM" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3169.png?9191" group-title="AL| FILMA HD/SERIALE",AL: RTV ILIRIDA FILM
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/579620.ts
 #EXTINF:-1 tvg-id="FilmDrame.al" tvg-name="AL: SKY DRAME" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3947.jpg?98503" group-title="AL| FILMA HD/SERIALE",AL: SKY DRAME
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294673.ts
 #EXTINF:-1 tvg-name="AL: STAR PLUS HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12076.png?27579" group-title="AL| FILMA HD/SERIALE",AL: STAR PLUS HD
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/785644.ts
-#EXTINF:-1 tvg-name="AL: T HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11131.jpg?45301" group-title="FAMILJARE",AL: T HD
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294540.ts
 #EXTINF:-1 tvg-name="AL: T 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11131.jpg?79174" group-title="AL| FILMA HD/SERIALE",AL: T 4K
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294662.ts
 #EXTINF:-1 tvg-name="AL: T HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11131.jpg?79174" group-title="FAMILJARE",AL: T HD
@@ -3089,8 +3169,6 @@ http://gloriouss.live/live/toni693417125/7a1dd48d1e/294703.ts
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294704.ts
 #EXTINF:-1 tvg-id="01TV.fr" tvg-name="AL: TRING 3+" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3044.jpg?81492" group-title="AL| FILMA HD/SERIALE",AL: TRING 3+
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294500.ts
-#EXTINF:-1 tvg-name="AL: TRING AKSION" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3044.jpg?68922" group-title="FAMILJARE",AL: TRING AKSION
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294663.ts
 #EXTINF:-1 tvg-name="AL: TRING COMEDY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3044.jpg?68922" group-title="AL| FILMA HD/SERIALE",AL: TRING COMEDY
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294664.ts
 #EXTINF:-1 tvg-name="AL: TRING FANTASY" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3044.jpg?68922" group-title="AL| FILMA HD/SERIALE",AL: TRING FANTASY
@@ -3101,8 +3179,6 @@ http://gloriouss.live/live/toni693417125/7a1dd48d1e/294667.ts
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294665.ts
 #EXTINF:-1 tvg-name="AL: TRING MUSE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3044.jpg?68922" group-title="AL| FILMA HD/SERIALE",AL: TRING MUSE
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294668.ts
-#EXTINF:-1 tvg-name="AL: TRING SHQIP" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3044.jpg?68922" group-title="FAMILJARE",AL: TRING SHQIP
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294669.ts
 #EXTINF:-1 tvg-name="AL: TRING SMILE" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3044.jpg?68922" group-title="AL| FILMA HD/SERIALE",AL: TRING SMILE
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294670.ts
 #EXTINF:-1 tvg-name="AL: TRING CLASSIC HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3055.png?5511" group-title="AL| FILMA HD/SERIALE",AL: TRING CLASSIC HD
@@ -3153,78 +3229,6 @@ http://gloriouss.live/live/toni693417125/7a1dd48d1e/579461.ts
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/579462.ts
 #EXTINF:-1 tvg-name="AL: DISCOVERY+ MAX 6 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13099.jpg?ver=96557" group-title="AL| FILMA HD/SERIALE",AL: DISCOVERY+ MAX 6 HD
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/579463.ts
-#EXTINF:-1 tvg-name="###### SPORT ######" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1b/Animated-Flag-Albania.gif" group-title="AL| SPORT",###### SPORT ######
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294782.ts
-#EXTINF:-1 tvg-name="AL: ART SPORT 1 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3353.png?ver=53648" group-title="AL| SPORT",AL: ART SPORT 1 4K
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/1171626.ts
-#EXTINF:-1 tvg-name="AL: ART SPORT 2 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3346.png?6349" group-title="AL| SPORT",AL: ART SPORT 2 4K
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294801.ts
-#EXTINF:-1 tvg-name="AL: ART SPORT 2 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3346.png?99160" group-title="AL| SPORT",AL: ART SPORT 2 HD
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/588235.ts
-#EXTINF:-1 tvg-name="AL: ART SPORT 3 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10098.png?42693" group-title="AL| SPORT",AL: ART SPORT 3 4K
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294802.ts
-#EXTINF:-1 tvg-name="AL: ART SPORT 3 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11073.png?75356" group-title="AL| SPORT",AL: ART SPORT 3 HD
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/588236.ts
-#EXTINF:-1 tvg-name="AL: ART SPORT 4 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8588.png?34564" group-title="AL| SPORT",AL: ART SPORT 4 4K
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/609989.ts
-#EXTINF:-1 tvg-name="AL: ART SPORT 5 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6134.png?83676" group-title="AL| SPORT",AL: ART SPORT 5 4K
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/410170.ts
-#EXTINF:-1 tvg-name="AL: ART SPORT 5 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6134.png?37101" group-title="AL| SPORT",AL: ART SPORT 5 HD
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/588260.ts
-#EXTINF:-1 tvg-name="AL: ART SPORT 6 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10099.png?16531" group-title="AL| SPORT",AL: ART SPORT 6 4K
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/410171.ts
-#EXTINF:-1 tvg-name="AL: SUPER SPORT 1 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3107.png?26807" group-title="AL| SPORT",AL: SUPER SPORT 1 4K
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/588269.ts
-#EXTINF:-1 tvg-name="AL: SUPER SPORT 1 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3107.png?72368" group-title="AL| SPORT",AL: SUPER SPORT 1 HD
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294788.ts
-#EXTINF:-1 tvg-name="AL: SUPER SPORT 2 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3122.png?19785" group-title="AL| SPORT",AL: SUPER SPORT 2 4K
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/588270.ts
-#EXTINF:-1 tvg-name="AL: SUPER SPORT 2 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3122.png?1452" group-title="AL| SPORT",AL: SUPER SPORT 2 HD
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294789.ts
-#EXTINF:-1 tvg-name="AL: SUPER SPORT 3 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3109.png?90946" group-title="AL| SPORT",AL: SUPER SPORT 3 4K
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/588271.ts
-#EXTINF:-1 tvg-name="AL: SUPER SPORT 3 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3109.png?39717" group-title="AL| SPORT",AL: SUPER SPORT 3 HD
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294790.ts
-#EXTINF:-1 tvg-name="AL: SUPER SPORT 4 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3105.png?62651" group-title="AL| SPORT",AL: SUPER SPORT 4 4K
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/588272.ts
-#EXTINF:-1 tvg-name="AL: SUPER SPORT 4 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3105.png?71932" group-title="AL| SPORT",AL: SUPER SPORT 4 HD
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294791.ts
-#EXTINF:-1 tvg-name="AL: SUPER SPORT 5 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3103.png?1223" group-title="AL| SPORT",AL: SUPER SPORT 5 4K
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/588273.ts
-#EXTINF:-1 tvg-name="AL: SUPER SPORT 5 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3103.png?72411" group-title="AL| SPORT",AL: SUPER SPORT 5 HD
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294792.ts
-#EXTINF:-1 tvg-name="AL: SUPER SPORT 6 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3099.png?30295" group-title="AL| SPORT",AL: SUPER SPORT 6 4K
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/588275.ts
-#EXTINF:-1 tvg-name="AL: SUPER SPORT 6 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3099.png?10538" group-title="AL| SPORT",AL: SUPER SPORT 6 HD
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294793.ts
-#EXTINF:-1 tvg-name="AL: SUPER SPORT 7 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3097.png?47238" group-title="AL| SPORT",AL: SUPER SPORT 7 HD
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294794.ts
-#EXTINF:-1 tvg-name="AL: TRING SPORT NEWS" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11052.jpg?27754" group-title="FAMILJARE",AL: TRING SPORT NEWS
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294783.ts
-#EXTINF:-1 tvg-name="AL: TRING SPORT 1 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3054.png?ver=38866" group-title="AL| SPORT",AL: TRING SPORT 1 4K
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/587377.ts
-#EXTINF:-1 tvg-name="AL: TRING SPORT 1 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3054.png?15228" group-title="AL| SPORT",AL: TRING SPORT 1 HD
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294784.ts
-#EXTINF:-1 tvg-name="AL: TRING SPORT 2 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3048.png?ver=37966" group-title="AL| SPORT",AL: TRING SPORT 2 4K
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/587376.ts
-#EXTINF:-1 tvg-name="AL: TRING SPORT 2 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3048.png?23985" group-title="AL| SPORT",AL: TRING SPORT 2 HD
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294785.ts
-#EXTINF:-1 tvg-name="AL: TRING SPORT 3 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3053.png?71213" group-title="AL| SPORT",AL: TRING SPORT 3 4K
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/587372.ts
-#EXTINF:-1 tvg-name="AL: TRING SPORT 3 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3053.png?40444" group-title="AL| SPORT",AL: TRING SPORT 3 HD
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294786.ts
-#EXTINF:-1 tvg-name="AL: TRING SPORT 4 HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3046.jpg?32847" group-title="AL| SPORT",AL: TRING SPORT 4 HD
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294787.ts
-#EXTINF:-1 tvg-name="AL: KUJTESA SPORT 1" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3200.png?25660" group-title="AL| SPORT",AL: KUJTESA SPORT 1
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294795.ts
-#EXTINF:-1 tvg-name="AL: KUJTESA SPORT 2" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3198.png?6873" group-title="AL| SPORT",AL: KUJTESA SPORT 2
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294796.ts
-#EXTINF:-1 tvg-name="AL: KUJTESA SPORT 3" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8570.png?32066" group-title="AL| SPORT",AL: KUJTESA SPORT 3
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294797.ts
-#EXTINF:-1 tvg-name="AL: KUJTESA SPORT 4" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11064.png?55652" group-title="AL| SPORT",AL: KUJTESA SPORT 4
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294798.ts
-#EXTINF:-1 tvg-id="RTSHSport.al" tvg-name="AL: RTSH SPORT HD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3147.jpeg?ver=40716" group-title="AL| SPORT",AL: RTSH SPORT HD
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294515.ts
 #EXTINF:-1 tvg-name="###### DOKUMENTAR ######" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1b/Animated-Flag-Albania.gif" group-title="AL| DOKUMENTAR",###### DOKUMENTAR ######
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294559.ts
 #EXTINF:-1 tvg-name="AL: ANIMAL PLANET 4K" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6644.png?57632" group-title="AL| DOKUMENTAR",AL: ANIMAL PLANET 4K
@@ -3267,12 +3271,8 @@ http://gloriouss.live/live/toni693417125/7a1dd48d1e/294570.ts
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294569.ts
 #EXTINF:-1 tvg-name="AL: TRAVEL CHANNEL" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12210.png?68458" group-title="AL| DOKUMENTAR",AL: TRAVEL CHANNEL
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294579.ts
-#EXTINF:-1 tvg-name="AL: SCAN TV" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3310.jpg?12916" group-title="FAMILJARE",AL: SCAN TV
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294607.ts
 #EXTINF:-1 tvg-name="AL: TLC" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1421.png?58847" group-title="AL| DOKUMENTAR",AL: TLC
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294582.ts
-#EXTINF:-1 tvg-name="AL: TRING HISTORI" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10672.png?68252" group-title="FAMILJARE",AL: TRING HISTORI
-http://gloriouss.live/live/toni693417125/7a1dd48d1e/294564.ts
 #EXTINF:-1 tvg-name="AL: TRING PLANET" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11016.png?60200" group-title="AL| DOKUMENTAR",AL: TRING PLANET
 http://gloriouss.live/live/toni693417125/7a1dd48d1e/294563.ts
 #EXTINF:-1 tvg-name="AL: TRING WORLD" tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3247.png?30520" group-title="AL| DOKUMENTAR",AL: TRING WORLD
